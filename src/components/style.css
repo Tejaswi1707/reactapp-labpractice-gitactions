@@ -1,0 +1,15 @@
+.container {
+  text-align: center;
+  margin-top: -250px;
+  font-family: Arial, sans-serif;
+}
+
+.container h1 {
+  color: #c36dd4;
+  font-size: 2.5rem;
+}
+
+.container p {
+  font-size: 1.2rem;
+  color: #383737;
+}
